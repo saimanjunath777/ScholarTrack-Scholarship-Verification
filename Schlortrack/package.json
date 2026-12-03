@@ -1,0 +1,20 @@
+{
+  "name": "scholartrack",
+  "version": "1.0.0",
+  "description": "ScholarTrack - Centralized Scholarship Verification and Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "scholarship",
+    "verification",
+    "management",
+    "centralized",
+    "fraud-prevention",
+    "education"
+  ],
+  "author": "ScholarTrack Development Team",
+  "license": "ISC"
+}
